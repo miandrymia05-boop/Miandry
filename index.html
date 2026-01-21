@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            color: aliceblue;
+            font-style: italic;
+        }
+        .vid{
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            z-index: -1;
+        }
+        header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: -5px;
+            box-shadow: 0px 5px 5px rgb(106, 235, 218);
+            height: 140px;
+            color: transparent;
+            background: url(3.jpg);
+            background-clip: auto;
+            -webkit-background-clip: auto;
+            animation: moving 10s linear infinite;
+        }
+        h1{
+            margin-left: -10px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            font-size: 40px;
+            color: transparent;
+            background: url(3.jpg);
+            background-clip: auto;
+            -webkit-background-clip: text;
+            animation: moving 10s linear infinite;
+        }
+        @keyframes moving {
+            from{
+                background-position: 0% 0%;
+            }
+            to{
+                background-position: 100% 100%;
+            }
+        }
+        .MM{
+            display: flex;
+        }
+
+        img{
+            width: 100px;
+            margin-right: 20px;
+            height: 120px;
+            margin-left: 15px;
+            margin-top: 15px;
+           }
+        .AIDE{
+            font-size: 25px;
+            margin-right: 40px;
+            color: transparent;
+            background: url(3.jpg);
+            background-clip: auto;
+            -webkit-background-clip: text;
+            animation: moving 10s linear infinite;
+        }
+        .one{
+            background: url(1.jpg);
+            width: 350px;
+            height: 300px;
+            align-content: center;
+            border-radius: 10px;
+            box-shadow: 1px 20px 20px black;
+            color: transparent;
+            background-clip: auto;
+            -webkit-background-clip: text;
+            animation: moving 10s linear infinite;
+        }
+        .Ore{
+            margin-left: 10px;
+        }
+        .EE{
+            margin-left: 10px;
+        }
+        .XX{
+            margin-left: 10px;
+        }
+        .AA{
+            background: url(13593.jpg);
+            width: 350px;
+            height: 300px;
+            align-content: center;
+            border-radius: 10px;
+            box-shadow: 0px 20px 20px black;
+            color: transparent;
+            background-clip: auto;
+            -webkit-background-clip: text;
+            animation: moving 10s linear infinite;
+        }
+        .BB{
+            background: url(13596.jpg);
+            width: 350px;
+            height: 300px;
+            align-content: center;
+            border-radius: 10px;
+            box-shadow: 1px 20px 20px black;
+            color: transparent;
+            background-clip: auto;
+            -webkit-background-clip: text;
+            animation: moving 10s linear infinite;
+        }
+        .LK{
+            display: flex;
+            justify-content: space-between;
+            margin-left: -20px;
+            margin-right: 45px;
+            margin-top: 30px;
+        }
+        footer{
+            text-align: center;
+            background-color: aliceblue;
+            width: 100%;
+            margin-bottom: -50px;
+            margin-top: 69.49999px;
+            height: 70px;
+            align-content: center;
+        }
+        a{
+            color: aliceblue;
+        }
+        .FF{
+            background-color: black;
+            height: 65px;
+        }
+    </style>
+</head>
+<body>
+    <section class="SEC">
+    <header>
+      <div class="MM">
+        <img src="abstract-7357080_1920.png" alt="LOGO">
+        <div class="title">
+        <h1>MON <br>PORTFOLIO</h1>
+        </div>
+      </div>
+        <div class="AIDE">
+        <B>AIDE</B>
+        </div>
+    </header>
+    </section>
+    <section class="LK">
+        <p>
+         <main class="one">
+            <div class="Ore">
+            <b style="font-size: 25px;">APROPOS</b><br>
+            <p></p>
+            <b>Nom: </b>RANDRIANOMBANA <br>
+            <b>Prenom: </b>Miandry <br>
+            <p>J'habite chez mes parents et je suis encore bosseur</p>
+            </div>
+         </main>
+        </p>
+        <main class="AA">
+            <div class="EE">
+                <b style="font-size: 25px;">CONTACTE</b>
+                <p>il y a quelques concactes que je peut donner</p>
+                <b>Numero de telephone: </b>0334465621 <br>
+                <b>Autre numero: </b>0356755543 <br>
+                <b>e-mail: </b>brigade@gmail.com <br>
+            </div>
+        </main>
+        <p></p>
+        <main class="BB">
+            <div class="XX">
+                <b style="font-size: 25px;">COMPETENCES</b>
+                <p>J'ai quelques competences dans divers travails</p>
+                <b>Par exemple: </b>Electronique, informatique, commerce <br>
+                <P>Meme si c'est pas mieux, c est mieux que rien</P>
+            </div>
+        </main>
+    </section>
+    <div class="vid">
+        <video autoplay loop muted class="vid">
+            <source src="Silky_Blue_720P_Motion_Background_Loop.mp4" type="video/mp4">
+        </video>
+    </div>
+    <footer>
+      <nav class="FF">
+        <b>Merci d'avoir regarder mon portfolio</b><br>
+        <b>21/01/2026</b><br>
+        <a href="https://www.facebook.com/profile.php?id=100081986508732">facebook</a>
+      </nav>
+    </footer>
+</body>
+</html>
